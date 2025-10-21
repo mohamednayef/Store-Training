@@ -3,3 +3,106 @@ obj/
 /packages/
 riderModule.iml
 /_ReSharper.Caches/
+
+#############
+
+# ========================
+# .NET / ASP.NET Core
+# ========================
+bin/
+obj/
+out/
+*.user
+*.rsuser
+*.suo
+*.cache
+*.pdb
+*.mdb
+*.dbmdl
+*.log
+*.vspscc
+*.vssscc
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+.idea/
+*.sln.docstates
+
+# Rider / JetBrains
+*.sln.iml
+.idea/
+*.DotSettings.user
+
+# ASP.NET Core environment files
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+secrets.json
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.local.json
+
+# Logs
+*.log
+logs/
+Logs/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+.nuget/
+*.bak
+
+# MacOS
+.DS_Store
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+~$*
+
+# Publish output
+publish/
+dist/
+wwwroot/lib/
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Node & Frontend related (if using React/Angular with API)
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.*
+
+# Entity Framework
+Migrations/
