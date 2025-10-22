@@ -2,6 +2,9 @@ using Microsoft.EntityFrameworkCore;
 using Store.G01.Domain.Contracts;
 using Store.G01.Persistence;
 using Store.G01.Persistence.Data.Contexts;
+using Store.G01.Services;
+using Store.G01.Services.Abstractions;
+using Store.G01.Services.Mapping.Products;
 
 namespace Store.G01.Web;
 
@@ -24,6 +27,9 @@ public class Program
             options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
         });
         builder.Services.AddScoped<IDbInitializer, DbInitializer>();
+        builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+        builder.Services.AddScoped<IServiceManager, ServiceManager>();
+        builder.Services.AddAutoMapper(m => m.AddProfile(new ProductProfile()));
 
         var app = builder.Build();
 

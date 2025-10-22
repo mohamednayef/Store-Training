@@ -11,4 +11,8 @@
       <ProjectReference Include="..\Store.G01.Services.Abstractions\Store.G01.Services.Abstractions.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="AutoMapper" Version="15.0.1" />
+    </ItemGroup>
+
 </Project>

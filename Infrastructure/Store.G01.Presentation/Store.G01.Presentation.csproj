@@ -10,4 +10,8 @@
       <ProjectReference Include="..\..\Core\Store.G01.Services.Abstractions\Store.G01.Services.Abstractions.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+    </ItemGroup>
+
 </Project>
